@@ -1,0 +1,10 @@
+{
+    "name": "admin/mvc",
+    "description": "mvc pattern demo",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {}
+}
